@@ -5,20 +5,20 @@
 class LazyagentCli < Formula
   desc "Lazy TUI for monitoring coding agent sessions"
   homepage "https://github.com/illegalstudio/lazyagent"
-  version "0.16.1"
+  version "0.16.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/illegalstudio/lazyagent/releases/download/v0.16.1/lazyagent-cli_0.16.1_darwin_amd64.zip"
-      sha256 "4f2488f9c8593186844add0e6f50c7ee7eb033377574379ecb782360b7d8bed5"
+      url "https://github.com/illegalstudio/lazyagent/releases/download/v0.16.2/lazyagent-cli_0.16.2_darwin_amd64.zip"
+      sha256 "c838626f8b8a4d6e5cdfb6b8012d1c5188d373a8dcd87cbc971d2aeca431b821"
 
       define_method(:install) do
         bin.install "lazyagent"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/illegalstudio/lazyagent/releases/download/v0.16.1/lazyagent-cli_0.16.1_darwin_arm64.zip"
-      sha256 "d3bff418cba92584ad8965c621dd55b490d411c865e9e586fd8c5f607c03597c"
+      url "https://github.com/illegalstudio/lazyagent/releases/download/v0.16.2/lazyagent-cli_0.16.2_darwin_arm64.zip"
+      sha256 "682d7e40c5ec03616131af8b39a13a168f59f914af91434a4f814cb86ee3dfbf"
 
       define_method(:install) do
         bin.install "lazyagent"
@@ -28,15 +28,15 @@ class LazyagentCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/illegalstudio/lazyagent/releases/download/v0.16.1/lazyagent-cli_0.16.1_linux_amd64.tar.gz"
-      sha256 "298b5b925d74f760424a2aab42552e30eeb2321b5ff112117945129f4b8dd661"
+      url "https://github.com/illegalstudio/lazyagent/releases/download/v0.16.2/lazyagent-cli_0.16.2_linux_amd64.tar.gz"
+      sha256 "be1db4ca9cd90726081ef15d120df546632a3e5c2d120574e918985862a2e449"
       define_method(:install) do
         bin.install "lazyagent"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/illegalstudio/lazyagent/releases/download/v0.16.1/lazyagent-cli_0.16.1_linux_arm64.tar.gz"
-      sha256 "4f5980d9cc8aba161e81961700807b3289e91ada36b8c4081b4884404b981091"
+      url "https://github.com/illegalstudio/lazyagent/releases/download/v0.16.2/lazyagent-cli_0.16.2_linux_arm64.tar.gz"
+      sha256 "e4f754708c2d005dea16bf78d108cbe93979d856232b5d5203f1fb6b79f7a096"
       define_method(:install) do
         bin.install "lazyagent"
       end
