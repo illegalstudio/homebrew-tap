@@ -5,7 +5,7 @@ cask "lazyagent" do
   version "0.16.2"
 
   on_macos do
-    sha256 "e7c227344b8ad5d2360e5d9d79807081ad20f080d5e99b5dabc0eb8b5b0a03d0"
+    sha256 "135600de6e03a2b7e8157121a7202b0d89b2aa8848ce01de6ba9136ea6ffccdc"
     url "https://github.com/illegalstudio/lazyagent/releases/download/v#{version}/Lazyagent_#{version}_darwin_universal.zip"
   end
 
