@@ -1,9 +1,9 @@
 class Elephc < Formula
   desc "PHP-to-native compiler targeting macOS ARM64"
   homepage "https://github.com/illegalstudio/elephc"
-  url "https://github.com/illegalstudio/elephc/releases/download/v0.27.10/elephc-v0.27.10-aarch64-apple-darwin.tar.gz"
-  sha256 "bbf2a7b7129c2c6ef88d6bee3d6ebc13db9250462df114b864899138f13fa6e1"
-  version "0.27.10"
+  url "https://github.com/illegalstudio/elephc/releases/download/v0.27.11/elephc-v0.27.11-aarch64-apple-darwin.tar.gz"
+  sha256 "921388681e56f3d591eb786f8f061c5f3680cdbb2b987be12f90033747a28b94"
+  version "0.27.11"
   license "MIT"
 
   depends_on :macos
@@ -17,6 +17,8 @@ class Elephc < Formula
     lib.install "libelephc_openssl.a"
     lib.install "libelephc_bcmath.a"
     lib.install "libelephc_gmp.a"
+    lib.install "libelephc_sodium.a"
+    lib.install "libelephc_password.a"
     lib.install "libelephc_random.a"
     lib.install "libelephc_uri.a"
     lib.install "libelephc_filter.a"
@@ -31,7 +33,10 @@ class Elephc < Formula
     lib.install "libelephc_pcntl.a"
     lib.install "libelephc_xml.a"
     lib.install "libelephc_fileinfo.a"
+    lib.install "libelephc_ftp.a"
     lib.install "libelephc_tidy.a"
+    lib.install "libelephc_zip.a"
+    lib.install "libelephc_pgsql.a"
     lib.install "libelephc_tokenizer.a"
     lib.install "libelephc_magician.a"
     lib.install "libelephc_reference.a"
