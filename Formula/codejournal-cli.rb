@@ -1,26 +1,26 @@
 class CodejournalCli < Formula
   desc "Project memory and work history for developers and coding agents"
   homepage "https://codejournal.online"
-  version "0.1.4"
+  version "0.1.5"
   license "MIT"
   on_macos do
     on_arm do
-      url "https://github.com/illegalstudio/codejournal-cli/releases/download/v0.1.4/codejournal-cli-v0.1.4-macos-arm64.tar.gz"
-      sha256 "75cefaf4dd61b39ba7f6f210dc3f84467254c3fd441bb322619aa4573ac66470"
+      url "https://github.com/illegalstudio/codejournal-cli/releases/download/v0.1.5/codejournal-cli-v0.1.5-macos-arm64.tar.gz"
+      sha256 "4b1428274cbc35e5ef42a1924c51b099bf377072dff118bfdbb394a3c4a6540d"
     end
     on_intel do
-      url "https://github.com/illegalstudio/codejournal-cli/releases/download/v0.1.4/codejournal-cli-v0.1.4-macos-x64.tar.gz"
-      sha256 "4ac835482a3d17b8e4477fe3b90d07e84724d3f54bb5c27eb4ba99301e03c3e3"
+      url "https://github.com/illegalstudio/codejournal-cli/releases/download/v0.1.5/codejournal-cli-v0.1.5-macos-x64.tar.gz"
+      sha256 "b695ddcf9765e4482deb3d0bb061ec4919dc111dd9bcdafb4f8837523fb749ae"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/illegalstudio/codejournal-cli/releases/download/v0.1.4/codejournal-cli-v0.1.4-linux-arm64.tar.gz"
-      sha256 "0a3b501039a70d4144cbc3a43c8fbe28eaafae42d09fa79b4b06680720f954fe"
+      url "https://github.com/illegalstudio/codejournal-cli/releases/download/v0.1.5/codejournal-cli-v0.1.5-linux-arm64.tar.gz"
+      sha256 "ab85a3352793fa2ad2d34b65d25f268e5cee4e0d2a6e51ef33b2722d28982e04"
     end
     on_intel do
-      url "https://github.com/illegalstudio/codejournal-cli/releases/download/v0.1.4/codejournal-cli-v0.1.4-linux-x64.tar.gz"
-      sha256 "655cd6b41b81e8710f11b17c2ab6ea0e573136628acb461511039da5b555fad9"
+      url "https://github.com/illegalstudio/codejournal-cli/releases/download/v0.1.5/codejournal-cli-v0.1.5-linux-x64.tar.gz"
+      sha256 "6132b4e541972124daf4d72aa3640e5bbc7f5e6a10af5a3a9f7228e6be30244a"
     end
   end
   def install
