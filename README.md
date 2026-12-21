@@ -32,3 +32,4 @@ brew install --cask <cask>
 | `gleaner` | Desktop moodboard for links, images, videos and notes |
 | `lazyagent` | Desktop app for monitoring coding agent sessions (includes the CLI) |
 | `mnemo` | Local-first desktop app to archive and search your AI chat conversations |
+| `toomanyprojects` | Dashboard for GitHub repositories, pull requests and issues |
