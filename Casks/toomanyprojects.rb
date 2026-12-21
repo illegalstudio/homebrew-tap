@@ -3,8 +3,7 @@ cask "toomanyprojects" do
   version "0.2.0"
   sha256 "5a7178c7df2d71c47b68ec31a2d2a98c8c506434ae9cf0f8cc5aad950f33a28e"
 
-  url "https://github.com/illegalstudio/toomanyprojects-releases/releases/download/v#{version}/TooManyProjects_#{version}_macos_universal.dmg",
-      verified: "github.com/illegalstudio/toomanyprojects-releases/"
+  url "https://github.com/illegalstudio/toomanyprojects-releases/releases/download/v#{version}/TooManyProjects_#{version}_macos_universal.dmg"
   name "TooManyProjects"
   desc "Dashboard for GitHub repositories, pull requests and issues"
   homepage "https://github.com/illegalstudio/toomanyprojects-releases"
