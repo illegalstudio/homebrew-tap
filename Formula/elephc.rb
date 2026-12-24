@@ -1,9 +1,9 @@
 class Elephc < Formula
   desc "PHP-to-native compiler targeting macOS ARM64"
   homepage "https://github.com/illegalstudio/elephc"
-  url "https://github.com/illegalstudio/elephc/releases/download/v0.27.12/elephc-v0.27.12-aarch64-apple-darwin.tar.gz"
-  sha256 "546d092d70a8b75b79e9100c223d15b49150d5680c691d55e678c4840456e9ca"
-  version "0.27.12"
+  url "https://github.com/illegalstudio/elephc/releases/download/v0.27.13/elephc-v0.27.13-aarch64-apple-darwin.tar.gz"
+  sha256 "932809b1087edc236d2ebcf0071f58e22b5dcaff82553497a9ed4e08343fd7c8"
+  version "0.27.13"
   license "MIT"
 
   depends_on :macos
